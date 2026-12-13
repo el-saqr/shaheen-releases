@@ -14,7 +14,7 @@ Supported game: **PUBG Mobile** (English game language). More games can be added
 
 ## ⬇ Download
 
-**[Download the latest version](https://github.com/el-saqr/fragcast-releases/releases/latest)** — open "Assets" and download `Shaheen-Setup-<version>.exe`.
+**[Download the latest version](https://github.com/el-saqr/shaheen-releases/releases/latest)** — open "Assets" and download `Shaheen-Setup-<version>.exe`.
 
 A license key is required to install and use Shaheen.
 
@@ -113,7 +113,7 @@ Shaheen checks for new versions in the background. When one is out, a small **"U
 
 ## Install
 
-1. [Download](https://github.com/el-saqr/fragcast-releases/releases/latest) `Shaheen-Setup-<version>.exe`.
+1. [Download](https://github.com/el-saqr/shaheen-releases/releases/latest) `Shaheen-Setup-<version>.exe`.
 2. Run it. If Windows shows "Windows protected your PC", click **More info → Run anyway**.
 3. Enter your **license key** (starts with `FC1-`).
 4. Start Shaheen, pick your game source, and turn on the detectors you want.
