@@ -1,7 +1,5 @@
 # Shaheen
 
-*Formerly FragCast. Already have FragCast 5.0.x? It updates itself to Shaheen and keeps your settings and license.*
-
 **Live stream alerts for mobile FPS games — powered only by what's on your screen.**
 
 Shaheen watches your gameplay video, recognises what happens in your match (eliminations, knocks, headshots, team wipes, long shots and more), and turns it into live stream alerts, counters, overlays and OBS actions — automatically, the moment it happens.
